@@ -2,20 +2,20 @@
   "SPDXID": "SPDXRef-DOCUMENT",
   "spdxVersion": "SPDX-2.3",
   "creationInfo": {
-    "created": "2026-04-16T08:21:32Z",
+    "created": "2026-11-13T11:42:22Z",
     "creators": [
       "Organization: NXP"
     ],
-    "licenseListVersion": "3.26"
+    "licenseListVersion": "3.28"
   },
-  "name": "freertos-kernel-v26.06.00",
+  "name": "freertos-kernel-v26.12.00",
   "dataLicense": "CC0-1.0",
-  "documentNamespace": "https://nxp.com/spdx/c65655ed-91a2-4cf9-add8-c9202218d134",
+  "documentNamespace": "https://nxp.com/spdx/f7b3bf38-2093-452b-9e45-4bb0987d1393",
   "packages": [
     {
-      "SPDXID": "SPDXRef-package-c65655ed-91a2-4cf9-add8-c9202218d134",
+      "SPDXID": "SPDXRef-package-f7b3bf38-2093-452b-9e45-4bb0987d1393",
       "name": "freertos-kernel",
-      "versionInfo": "v26.06.00",
+      "versionInfo": "v26.12.00",
       "licenseConcluded": "(BSD-3-Clause)",
       "licenseDeclared": "(BSD-3-Clause)",
       "downloadLocation": "https://github.com/nxp-mcuxpresso/freertos-kernel",
@@ -25,7 +25,7 @@
       "filesAnalyzed": false
     },
     {
-      "SPDXID": "SPDXRef-package-c65655ed-91a2-4cf9-add8-c9202218d134---b7b4d7f2-95ac-4480-93c9-ceeee76828c8",
+      "SPDXID": "SPDXRef-package-57cb6576-5301-47b1-923a-b254ae9d7d2d",
       "name": "FreeRTOS Real Time Kernel",
       "versionInfo": "V11.3.2",
       "licenseConcluded": "MIT",
@@ -37,7 +37,7 @@
       "externalRefs": [
         {
           "referenceCategory": "OTHER",
-          "referenceLocator": "9efdd2bb-848c-4c83-8d9e-f331ba338564",
+          "referenceLocator": "460f2fbd-2d65-44b8-ae0a-ab0a37c8445b",
           "referenceType": "BlackDuck-ComponentOrigin"
         },
         {
@@ -68,12 +68,12 @@
     {
       "spdxElementId": "SPDXRef-DOCUMENT",
       "relationshipType": "DESCRIBES",
-      "relatedSpdxElement": "SPDXRef-package-c65655ed-91a2-4cf9-add8-c9202218d134"
+      "relatedSpdxElement": "SPDXRef-package-f7b3bf38-2093-452b-9e45-4bb0987d1393"
     },
     {
-      "spdxElementId": "SPDXRef-package-c65655ed-91a2-4cf9-add8-c9202218d134",
+      "spdxElementId": "SPDXRef-package-f7b3bf38-2093-452b-9e45-4bb0987d1393",
       "relationshipType": "CONTAINS",
-      "relatedSpdxElement": "SPDXRef-package-c65655ed-91a2-4cf9-add8-c9202218d134---b7b4d7f2-95ac-4480-93c9-ceeee76828c8"
+      "relatedSpdxElement": "SPDXRef-package-57cb6576-5301-47b1-923a-b254ae9d7d2d"
     }
   ]
 }
